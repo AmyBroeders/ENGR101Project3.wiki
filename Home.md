@@ -13,3 +13,5 @@
 16 June: Harrison has completed the Challenge code. Amy is going to start on the install instructions and edit the indentation of the challenge code, Conrad is going to edit the core/completion/challenge versions together for our final version of the robot.cpp file.
 
 19 June: Final meeting, ironed out the issues with the install instructions and the final robot.cpp file.
+
+Note: This is an edited version of what was originally in the footer, written by Joaquin, but because I moved it here and deleted the footer it removed his name from it.
