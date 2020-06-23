@@ -8,7 +8,7 @@
 
 6 June: All the prerequisites for the assignment have been installed.
 
-7 June: Amy has 
+7 June: Amy has gotten a testing regime
 
 8 June: Harrison has finished core code(working draft).
 
